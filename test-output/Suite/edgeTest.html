@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>edgeTest</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>34/12/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>18/6/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Feb 17 20:59:38 IST 2026</td>
+<td>Started on:</td><td>Wed Feb 18 22:35:11 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>138 seconds (138071 ms)</td>
+<tr><td>Total time:</td><td>45 seconds (45533 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,23 +76,16 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.validateBreadcrumbUI()'><b>validateBreadcrumbUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: The following asserts failed:
-	Breadcrumb root mismatch expected [Dashboard] but found [Policy Holders],
-	Breadcrumb leaf mismatch expected [Applied Policy Holders] but found [View]
-	at com.cognizant.major.AppliedPolicyHolders.validateBreadcrumbUI(AppliedPolicyHolders.java:51)
+<td title='com.cognizant.major.AppliedPolicyHolders.Previous_Button_Functionality_Validation()'><b>Previous_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td><div><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
+	at com.cognizant.major.AppliedPolicyHolders.Previous_Button_Functionality_Validation(AppliedPolicyHolders.java:543)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1938217412", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1938217412'><pre>java.lang.AssertionError: The following asserts failed:
-	Breadcrumb root mismatch expected [Dashboard] but found [Policy Holders],
-	Breadcrumb leaf mismatch expected [Applied Policy Holders] but found [View]
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-	at com.cognizant.major.AppliedPolicyHolders.validateBreadcrumbUI(AppliedPolicyHolders.java:51)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace736714033", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace736714033'><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.cognizant.major.AppliedPolicyHolders.Previous_Button_Functionality_Validation(AppliedPolicyHolders.java:543)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -107,26 +100,28 @@ function toggleAllBoxes() {
 	at org.testng.TestRunner.privateRun(TestRunner.java:848)
 	at org.testng.TestRunner.run(TestRunner.java:621)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
 <td title='com.cognizant.major.AppliedPolicyHolders.Previous_Button_UI_Validation()'><b>Previous_Button_UI_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td><div><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
 	at com.cognizant.major.AppliedPolicyHolders.Previous_Button_UI_Validation(AppliedPolicyHolders.java:197)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace315645240", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace315645240'><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1476061571", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1476061571'><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1578)
 	at org.testng.Assert.assertTrue(Assert.java:57)
@@ -145,284 +140,21 @@ function toggleAllBoxes() {
 	at org.testng.TestRunner.privateRun(TestRunner.java:848)
 	at org.testng.TestRunner.run(TestRunner.java:621)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.Next_Button_Functionality_Validation()'><b>Next_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: The following asserts failed:
-	expected [NEXT] but found [...]
-	at com.cognizant.major.AppliedPolicyHolders.Next_Button_Functionality_Validation(AppliedPolicyHolders.java:574)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1809070909", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1809070909'><pre>java.lang.AssertionError: The following asserts failed:
-	expected [NEXT] but found [...]
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-	at com.cognizant.major.AppliedPolicyHolders.Next_Button_Functionality_Validation(AppliedPolicyHolders.java:574)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.Previous_Button_Functionality_Validation()'><b>Previous_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at com.cognizant.major.AppliedPolicyHolders.Previous_Button_Functionality_Validation(AppliedPolicyHolders.java:543)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace774550912", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace774550912'><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.cognizant.major.AppliedPolicyHolders.Previous_Button_Functionality_Validation(AppliedPolicyHolders.java:543)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.Next_Button_UI_Validation()'><b>Next_Button_UI_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: The following asserts failed:
-	expected [NEXT] but found [...]
-	at com.cognizant.major.AppliedPolicyHolders.Next_Button_UI_Validation(AppliedPolicyHolders.java:228)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1420838110", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1420838110'><pre>java.lang.AssertionError: The following asserts failed:
-	expected [NEXT] but found [...]
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-	at com.cognizant.major.AppliedPolicyHolders.Next_Button_UI_Validation(AppliedPolicyHolders.java:228)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.Next_Button_Functionality_Validation()'><b>Next_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at com.cognizant.major.ApprovedPolicyHolders.Next_Button_Functionality_Validation(ApprovedPolicyHolders.java:512)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1597687988", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1597687988'><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.cognizant.major.ApprovedPolicyHolders.Next_Button_Functionality_Validation(ApprovedPolicyHolders.java:512)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.Previous_Button_Functionality_Validation()'><b>Previous_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at com.cognizant.major.ApprovedPolicyHolders.Previous_Button_Functionality_Validation(ApprovedPolicyHolders.java:496)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace19314358", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace19314358'><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.cognizant.major.ApprovedPolicyHolders.Previous_Button_Functionality_Validation(ApprovedPolicyHolders.java:496)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.Previous_Button_UI_Validation()'><b>Previous_Button_UI_Validation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at com.cognizant.major.ApprovedPolicyHolders.Previous_Button_UI_Validation(ApprovedPolicyHolders.java:220)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace474411735", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace474411735'><pre>java.lang.AssertionError: Previous button is NOT present on the page. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.cognizant.major.ApprovedPolicyHolders.Previous_Button_UI_Validation(ApprovedPolicyHolders.java:220)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.ok_Alert_Of_DeleteButton_validation()'><b>ok_Alert_Of_DeleteButton_validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: The following asserts failed:
-	expected [false] but found [true]
-	at com.cognizant.major.AppliedPolicyHolders.ok_Alert_Of_DeleteButton_validation(AppliedPolicyHolders.java:482)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace358024998", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace358024998'><pre>java.lang.AssertionError: The following asserts failed:
-	expected [false] but found [true]
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-	at com.cognizant.major.AppliedPolicyHolders.ok_Alert_Of_DeleteButton_validation(AppliedPolicyHolders.java:482)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:848)
-	at org.testng.TestRunner.run(TestRunner.java:621)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-</pre></div></td>
-<td>5</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
 <td title='com.cognizant.major.AppliedPolicyHolders.validateHeaderandBreadcrumbFunctionality()'><b>validateHeaderandBreadcrumbFunctionality</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td><div><pre>java.lang.AssertionError: The following asserts failed:
@@ -430,12 +162,8 @@ function toggleAllBoxes() {
 	Dashboard page is not loaded succesfully expected [Dashboard] but found [Policy Holders]
 	at com.cognizant.major.AppliedPolicyHolders.validateHeaderandBreadcrumbFunctionality(AppliedPolicyHolders.java:253)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 17 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1608753744", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1608753744'><pre>java.lang.AssertionError: The following asserts failed:
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2036704540", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2036704540'><pre>java.lang.AssertionError: The following asserts failed:
 	Breadcrumb root mismatch expected [Dashboard] but found [Policy Holders],
 	Dashboard page is not loaded succesfully expected [Dashboard] but found [Policy Holders]
 	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
@@ -455,70 +183,35 @@ function toggleAllBoxes() {
 	at org.testng.TestRunner.privateRun(TestRunner.java:848)
 	at org.testng.TestRunner.run(TestRunner.java:621)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.ResetButtonFunctionalityValidation()'><b>ResetButtonFunctionalityValidation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//label[normalize-space()=&apos;Policy Status&apos;]/ancestor::*[self::div or self::td][1]//span[contains(@class,&apos;select2-selection&apos;)]&quot;}
-  (Session info: MicrosoftEdge=145.0.3800.58)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [952468a34b66e03744aa18043edf59c3, findElement {using=xpath, value=//label[normalize-space()=&apos;Policy Status&apos;]/ancestor::*[self::div or self::td][1]//span[contains(@class,&apos;select2-selection&apos;)]}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 145.0.3800.58, fedcm:accounts: true, goog:processID: 25608, ms:edgeOptions: {debuggerAddress: localhost:62688}, msedge: {msedgedriverVersion: 145.0.3800.58 (64ad1900648f..., userDataDir: C:\Users\2461178\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62688/devtoo..., se:cdpVersion: 145.0.3800.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 952468a34b66e03744aa18043edf59c3
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
-	at com.cognizant.major.ApprovedPolicyHolders.lambda$3(ApprovedPolicyHolders.java:407)
-	at com.cognizant.major.ApprovedPolicyHolders.ResetButtonFunctionalityValidation(ApprovedPolicyHolders.java:443)
+<td title='com.cognizant.major.AppliedPolicyHolders.validateBreadcrumbUI()'><b>validateBreadcrumbUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	Breadcrumb root mismatch expected [Dashboard] but found [Policy Holders],
+	Breadcrumb leaf mismatch expected [Applied Policy Holders] but found [View]
+	at com.cognizant.major.AppliedPolicyHolders.validateBreadcrumbUI(AppliedPolicyHolders.java:51)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1812864829", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1812864829'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//label[normalize-space()=&apos;Policy Status&apos;]/ancestor::*[self::div or self::td][1]//span[contains(@class,&apos;select2-selection&apos;)]&quot;}
-  (Session info: MicrosoftEdge=145.0.3800.58)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21&apos;
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [952468a34b66e03744aa18043edf59c3, findElement {using=xpath, value=//label[normalize-space()=&apos;Policy Status&apos;]/ancestor::*[self::div or self::td][1]//span[contains(@class,&apos;select2-selection&apos;)]}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 145.0.3800.58, fedcm:accounts: true, goog:processID: 25608, ms:edgeOptions: {debuggerAddress: localhost:62688}, msedge: {msedgedriverVersion: 145.0.3800.58 (64ad1900648f..., userDataDir: C:\Users\2461178\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62688/devtoo..., se:cdpVersion: 145.0.3800.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 952468a34b66e03744aa18043edf59c3
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
-	at com.cognizant.major.ApprovedPolicyHolders.lambda$3(ApprovedPolicyHolders.java:407)
-	at com.cognizant.major.ApprovedPolicyHolders.ResetButtonFunctionalityValidation(ApprovedPolicyHolders.java:443)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1058650291", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1058650291'><pre>java.lang.AssertionError: The following asserts failed:
+	Breadcrumb root mismatch expected [Dashboard] but found [Policy Holders],
+	Breadcrumb leaf mismatch expected [Applied Policy Holders] but found [View]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at com.cognizant.major.AppliedPolicyHolders.validateBreadcrumbUI(AppliedPolicyHolders.java:51)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -533,30 +226,33 @@ Session ID: 952468a34b66e03744aa18043edf59c3
 	at org.testng.TestRunner.privateRun(TestRunner.java:848)
 	at org.testng.TestRunner.run(TestRunner.java:621)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>1</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.Next_Button_UI_Validation()'><b>Next_Button_UI_Validation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td><div><pre>java.lang.AssertionError: Next button is NOT present on the page. expected [true] but found [false]
-	at com.cognizant.major.ApprovedPolicyHolders.Next_Button_UI_Validation(ApprovedPolicyHolders.java:236)
+<td title='com.cognizant.major.AppliedPolicyHolders.Next_Button_Functionality_Validation()'><b>Next_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	expected [NEXT] but found [...]
+	at com.cognizant.major.AppliedPolicyHolders.Next_Button_Functionality_Validation(AppliedPolicyHolders.java:574)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
-... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace152896328", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace152896328'><pre>java.lang.AssertionError: Next button is NOT present on the page. expected [true] but found [false]
-	at org.testng.Assert.fail(Assert.java:111)
-	at org.testng.Assert.failNotEquals(Assert.java:1578)
-	at org.testng.Assert.assertTrue(Assert.java:57)
-	at com.cognizant.major.ApprovedPolicyHolders.Next_Button_UI_Validation(ApprovedPolicyHolders.java:236)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace505635448", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace505635448'><pre>java.lang.AssertionError: The following asserts failed:
+	expected [NEXT] but found [...]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at com.cognizant.major.AppliedPolicyHolders.Next_Button_Functionality_Validation(AppliedPolicyHolders.java:574)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
@@ -571,15 +267,62 @@ Session ID: 952468a34b66e03744aa18043edf59c3
 	at org.testng.TestRunner.privateRun(TestRunner.java:848)
 	at org.testng.TestRunner.run(TestRunner.java:621)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
-	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-	at java.base/java.lang.Thread.run(Thread.java:1583)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
 <td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.Next_Button_UI_Validation()'><b>Next_Button_UI_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	expected [NEXT] but found [...]
+	at com.cognizant.major.AppliedPolicyHolders.Next_Button_UI_Validation(AppliedPolicyHolders.java:228)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace369351727", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace369351727'><pre>java.lang.AssertionError: The following asserts failed:
+	expected [NEXT] but found [...]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at com.cognizant.major.AppliedPolicyHolders.Next_Button_UI_Validation(AppliedPolicyHolders.java:228)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
@@ -590,175 +333,95 @@ Session ID: 952468a34b66e03744aa18043edf59c3
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.resetButtonUi()'><b>resetButtonUi</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td title='com.cognizant.major.AppliedPolicyHolders.paginationNumberValidationUI()'><b>paginationNumberValidationUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validateCustomerNameDropdownUI()'><b>validateCustomerNameDropdownUI</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.paginationNumberValidationUI()'><b>paginationNumberValidationUI</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.Search_Button_Functionality_Validation()'><b>Search_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>1</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.trashIconAlertFunctionality()'><b>trashIconAlertFunctionality</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validatePolicyNameDropdownFunctionality()'><b>validatePolicyNameDropdownFunctionality</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>1</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validateCustomerNameDropdownFunctionality()'><b>validateCustomerNameDropdownFunctionality</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.paginationNumberValidationFunctionality()'><b>paginationNumberValidationFunctionality</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.Policy_Status_Filter_UI_Validation()'><b>Policy_Status_Filter_UI_Validation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>1</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.resetButtonUi()'><b>resetButtonUi</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
 <td title='com.cognizant.major.AppliedPolicyHolders.validateTableHeadersUI()'><b>validateTableHeadersUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.paginationNumberValidationFunctionality()'><b>paginationNumberValidationFunctionality</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.ResetButtonFunctionalityValidation()'><b>ResetButtonFunctionalityValidation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>4</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.scrollUpButtonUI()'><b>scrollUpButtonUI</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validateBreadcrumbUI()'><b>validateBreadcrumbUI</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.vaidateSubCategoryDropdownFunctionality()'><b>vaidateSubCategoryDropdownFunctionality</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>1</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.validatePageHeaderUi()'><b>validatePageHeaderUi</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validatePageHeaderUi()'><b>validatePageHeaderUi</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.validateCustomerNameDropdownFunctionality()'><b>validateCustomerNameDropdownFunctionality</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.ScrollUpbuttonFunctionalityValidation()'><b>ScrollUpbuttonFunctionalityValidation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>1</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.Policy_Status_Filter_Functionality_Validation()'><b>Policy_Status_Filter_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>1</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.searchButtonUi()'><b>searchButtonUi</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.validateCustomerNameDropdownUI()'><b>validateCustomerNameDropdownUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validateSubCategoryDropdownUI()'><b>validateSubCategoryDropdownUI</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.searchButtonUi()'><b>searchButtonUi</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
 <td title='com.cognizant.major.AppliedPolicyHolders.scrollUpButtonUI()'><b>scrollUpButtonUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.cancel_Alert_Of_DeleteButton_validation()'><b>cancel_Alert_Of_DeleteButton_validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td title='com.cognizant.major.AppliedPolicyHolders.validateCustomerNameDropdownUI()'><b>validateCustomerNameDropdownUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
-<td>5</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.Policy_Status_Filter_UI_Validation()'><b>Policy_Status_Filter_UI_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td title='com.cognizant.major.AppliedPolicyHolders.validateCustomerNameDropdownFunctionality()'><b>validateCustomerNameDropdownFunctionality</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.ResetButtonFunctionalityValidation()'><b>ResetButtonFunctionalityValidation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>2</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.Search_Button_Functionality_Validation()'><b>Search_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.validatePageHeaderUi()'><b>validatePageHeaderUi</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.paginationNumberValidationFunctionality()'><b>paginationNumberValidationFunctionality</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.Policy_Status_Filter_Functionality_Validation()'><b>Policy_Status_Filter_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
 <td>1</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
-<tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validateHeaderandBreadcrumbFunctionality()'><b>validateHeaderandBreadcrumbFunctionality</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
-<td></td>
-<td>1</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
 <td title='com.cognizant.major.AppliedPolicyHolders.trashIconAlertUI()'><b>trashIconAlertUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.paginationNumberValidationUI()'><b>paginationNumberValidationUI</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td title='com.cognizant.major.AppliedPolicyHolders.cancel_Alert_Of_DeleteButton_validation()'><b>cancel_Alert_Of_DeleteButton_validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>4</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.ScrollUpbuttonFunctionalityValidation()'><b>ScrollUpbuttonFunctionalityValidation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>2</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.ok_Alert_Of_DeleteButton_validation()'><b>ok_Alert_Of_DeleteButton_validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td></td>
+<td>4</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
+<tr>
+<td title='com.cognizant.major.AppliedPolicyHolders.Policy_Status_Filter_UI_Validation()'><b>Policy_Status_Filter_UI_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
 <td>0</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.validateTableHeadersUI()'><b>validateTableHeadersUI</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
+<td title='com.cognizant.major.AppliedPolicyHolders.searchButtonUi()'><b>searchButtonUi</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
 <td>0</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.ApprovedPolicyHolders.ScrollUpbuttonFunctionalityValidation()'><b>ScrollUpbuttonFunctionalityValidation</b><br>Test class: com.cognizant.major.ApprovedPolicyHolders</td>
+<td title='com.cognizant.major.AppliedPolicyHolders.resetButtonUi()'><b>resetButtonUi</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
-<td>1</td>
-<td>com.cognizant.major.ApprovedPolicyHolders@7770f470</td></tr>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 <tr>
-<td title='com.cognizant.major.AppliedPolicyHolders.Search_Button_Functionality_Validation()'><b>Search_Button_Functionality_Validation</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
+<td title='com.cognizant.major.AppliedPolicyHolders.trashIconAlertFunctionality()'><b>trashIconAlertFunctionality</b><br>Test class: com.cognizant.major.AppliedPolicyHolders</td>
 <td></td>
-<td>3</td>
-<td>com.cognizant.major.AppliedPolicyHolders@d35dea7</td></tr>
+<td>0</td>
+<td>com.cognizant.major.AppliedPolicyHolders@28701274</td></tr>
 </table><p>
 </body>
 </html>
